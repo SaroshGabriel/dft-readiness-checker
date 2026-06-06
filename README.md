@@ -9,7 +9,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776ab?logo=python&logoColor=white)
 
 > **Status: planned.** Part of the DFT roadmap alongside
-> [`dft-fundamentals`](https://github.com/SaroshGabriel/dft-fundamentals).
+> [`dft-fundamentals`](https://github.com/ChargeInMotion/dft-fundamentals).
 
 ---
 
@@ -45,9 +45,9 @@ scorecard.
 
 ## Related
 
-- [`dft-fundamentals`](https://github.com/SaroshGabriel/dft-fundamentals) — DFT concepts + scan/ATPG prototypes
-- [`atpg-python-tool`](https://github.com/SaroshGabriel/atpg-python-tool) — pattern generation (the step after readiness)
+- [`dft-fundamentals`](https://github.com/ChargeInMotion/dft-fundamentals) — DFT concepts + scan/ATPG prototypes
+- [`atpg-python-tool`](https://github.com/ChargeInMotion/atpg-python-tool) — pattern generation (the step after readiness)
 
 ## Author
 
-**Sarosh (KJ)** · [github.com/SaroshGabriel](https://github.com/SaroshGabriel) · saroshjibreel@gmail.com
+**Sarosh (KJ)** · [github.com/ChargeInMotion](https://github.com/ChargeInMotion) · sarosh@chargeinmotion.dev
